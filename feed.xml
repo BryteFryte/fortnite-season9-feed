@@ -9,8 +9,8 @@
         <item>
             <title>Fortnite 10.40.1 - Overtime before we're... Out of Time?</title>
             <link>https://www.fortnite.com/news/patch-notes-v10-40-1</link>
-            <pubDate>Tus, 30 Jul 2019 00:00:00 +0000</pubDate>
-            <desciption>Temp</desciption>
+            <pubDate>Tus, 30 Jul 2019 01:00:00 +0000</pubDate>
+            <desciption></desciption>
             <category>FNOG Patch Notes</category>
             <enclosure url="" length="100%" type="image/jpeg"></enclosure>
             <media:content medium="image" url="https://github.com/BryteFryte/fortnite-season9-feed/blob/main/Images/10.40.1.jpeg"/>
@@ -19,8 +19,32 @@
         <item>
             <title>Fortnite 10.30 - It's Taco Time!</title>
             <link>https://www.fortnite.com/news/patch-notes-v10-30</link>
-            <pubDate>Sun, 28 Jul 2019 00:00:00 +0000</pubDate>
-            <desciption>Temp</desciption>
+            <pubDate>Sun, 28 Jul 2019 01:00:00 +0000</pubDate>
+            <desciption></desciption>
+            <category>FNOG Patch Notes</category>
+        </item>
+
+        <item>
+            <title>Fortnite 10.20 - Fortnite X Mayhem!</title>
+            <link>https://www.fortnite.com/news/patch-notes-v10-20</link>
+            <pubDate>Sun, 28 Jul 2019 01:00:00 +0000</pubDate>
+            <desciption></desciption>
+            <category>FNOG Patch Notes</category>
+        </item>
+
+        <item>
+            <title>Fortnite 10.10 - Beware the Horde.</title>
+            <link>https://www.fortnite.com/news/patch-notes-v10-10</link>
+            <pubDate>Sun, 28 Jul 2019 01:00:00 +0000</pubDate>
+            <desciption></desciption>
+            <category>FNOG Patch Notes</category>
+        </item>
+
+        <item>
+            <title>Fortnite 10.00 - Out of Time.</title>
+            <link>https://www.fortnite.com/news/patch-notes-v10-00</link>
+            <pubDate>Sun, 28 Jul 2019 01:00:00 +0000</pubDate>
+            <desciption></desciption>
             <category>FNOG Patch Notes</category>
         </item>
     </channel>
