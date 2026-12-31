@@ -5,12 +5,22 @@
         <desciption>Edited Patch Note Details for custom Fortnite Launchers through Steam</desciption>
         <language>en-us</language>
         <generator>Custom Rss Feed</generator>
+
         <item>
-            <title>Fortnite Season X - Out of Time</title>
+            <title>Fortnite 10.40.1 - Overtime before we're... Out of Time?</title>
             <link>https://www.fortnite.com/news/patch-notes-v10-40-1</link>
             <pubDate>Tus, 30 Jul 2019 00:00:00 +0000</pubDate>
-            <desciption>New Season, new Battle Pass. 100 Levels, over 100 new rewards.</desciption>
-            <category>OG Patch Notes</category>
+            <desciption>Temp</desciption>
+            <category>FNOG Patch Notes</category>
+            <enclosure url="https://github.com/BryteFryte/fortnite-season9-feed/blob/main/Images/10.40.1.jpeg" length="12345" type="image/jpeg"></enclosure>
+        </item>
+
+        <item>
+            <title>Fortnite 10.30 - It's Taco Time!</title>
+            <link>https://www.fortnite.com/news/patch-notes-v10-30</link>
+            <pubDate>Sun, 28 Jul 2019 00:00:00 +0000</pubDate>
+            <desciption>Temp</desciption>
+            <category>FNOG Patch Notes</category>
         </item>
     </channel>
 </rss>
